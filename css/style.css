@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: azure;
+}
+.section1{
+    background-image: url(../images/images/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 750px;
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    
+}
+.caveat-logo {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 40px;
+}
+
+.nunito-categories {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+ul{
+    display: flex;
+}
+li{
+    list-style-type: none;
+    margin: 20px;
+    transition: all 3s ease-in;
+}
+
+.nunito-categories li:hover{
+
+    border-bottom: 3px solid aliceblue;
+}
+.headers{
+    display: flex;
+    font-size: 35px;
+    margin-top: 50px;
+    justify-content: center;
+align-items: center;
+height: 550px;
+}
+.headers h1{
+    margin-top: 20px;
+    font-size: 120px;
+}
+.caveat-h3 {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 70px;
+}
+.nunito-h1 {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: rgb(241, 224, 204);
+}
+.section2{
+    display: flex;
+    background-color: black;
+    height: 250px;
+}
+.nunito-collection {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    width: 70%;
+    background-color: #f7e2e2;
+    display: flex;
+    margin-top: 10px;
+   
+}
+.image img{
+    width: 100%;
+    height: 240px;
+}
+.collection-left h2{
+    margin: 15px;
+    color: rgb(182, 24, 121);
+    
+    
+}
+.collection-left .p1{
+    color: black;
+    margin: 15px;
+}
+.collection-left b{
+    color: rgb(182, 24, 121);
+    font-size: large;
+}
+.collection-left{
+text-align: center;
+}
+.nunito-btn1 {
+font-family: "Nunito", sans-serif;
+font-optical-sizing: auto;
+font-weight: 400;
+font-style: normal;
+background-color: rgb(182, 24, 121);
+color: white;
+padding: 7px;
+border-radius: 25px;
+border: none;
+width: 135px;
+margin: 10px;    
+transition: all .2s ease-in;
+}
+.nunito-btn1:hover{
+    background-color: black;
+}
+button img{
+    position: relative;
+    top: 5px;
+
+}
+.nunito-delivery {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+.nunito-delivery h3{
+    color:rgb(241, 224, 204) ;
+    margin: 15px;
+}
+.p3{
+    color: gray;
+}
+.p4{
+    color: rgb(182, 24, 121);
+}
+.nunito-delivery img{
+    margin: 15px;
+}
+.nunito-delivery img:hover{
+    color: rgb(182, 24, 121);
+}
+.section3{
+    background-color: black;
+}
+.nunito-h2 {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.flowers{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.logo{
+    margin: auto;
+    width: 20%;
+}
+.spans{
+    text-align: center;
+    font-size: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+.span2{
+    text-decoration: line-through;
+}
+button{
+ background-color: rgb(182, 24, 121);
+    color: white;
+    padding: 5px;
+    border-radius: 25px;
+    border: none;
+    width: 150px;
+    margin: 20px;
+}
+.btns{
+    text-align: center;
+}
+.btns button:hover{
+    color: rgb(182, 24, 121);
+    background-color: white;
+}
+.child {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  border-radius: 40px;
+}
+
+.child img {
+  
+  width: 100%;
+  border-radius: 25px;
+}
+
+.layer {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.29);
+  border-radius: 45px;
+  
+  transition:  all .5s ease-in ;
+}
+.child:hover .layer{
+    top: 0;
+    
+}
+.section4{
+    background-color: black;
+}
+.section5{
+    background-image: url(../images/images/lizzie-BqYoSL76lGo-unsplash\ 2.png);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    
+}
+.footer {
+    width: 100%;
+    height: 350px;
+    background-color: black;
+    color: white;
+    overflow: hidden;
+}
+.nunito-all-col {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    display: flex;
+    justify-content: space-evenly;
+}
+.col2 {
+    width: 20%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.col2 h3{
+    margin: 15px;
+}
+.col2 p {
+    color: rgb(169, 165, 165);
+    margin: 15px;
+    transition: .1s;
+}
+.col2 p:hover {
+    color: white;
+}
+.social{
+    text-align: center;
+    
+}
+i{
+    font-size: 35px;
+    margin: 10px;
+}
+i:hover{
+    color:  rgb(182, 24, 121);
+}
